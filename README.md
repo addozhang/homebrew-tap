@@ -11,3 +11,11 @@ Native macOS `⌘-Tab` app and window switcher with first-letter (English & Piny
 ```bash
 brew install --cask addozhang/tap/abctab
 ```
+
+### CaretIME
+
+Lightweight macOS menu bar utility that briefly shows your current input source near the cursor when focus enters a text field.
+
+```bash
+brew install --cask addozhang/tap/caretime
+```
