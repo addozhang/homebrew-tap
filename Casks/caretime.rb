@@ -1,6 +1,6 @@
 cask "caretime" do
-  version "0.1.0"
-  sha256 "692a334409e7c6e2a4415a9b0ac4222305119eef8ce70a7409c57bc9e1d1532c"
+  version "0.1.1"
+  sha256 "770d9a72e10f611ffc58c617938124fb57b7030b081d634372783776dae9e65c"
 
   url "https://github.com/addozhang/CaretIME/releases/download/v#{version}/CaretIME-#{version}.zip"
   name "CaretIME"
